@@ -1,16 +1,16 @@
 	PHASE 1 — SQL (QAS)
 
-	PHASE 2 —
+	PHASE 2 — LINUX (QAS)
 
-	PHASE 3 — LINUX (QAS)
+	PHASE 3 — JAVA (QAS)
+	
+	PHASE 4 — PYTHON (QAS)
 
-	PHASE 4 — LOG ANALYSIS (QAS)
+	PHASE 5 — LOG ANALYSIS (QAS)
 
-	PHASE 5 — PRODUCTION SUPPORT (QAS)
+	PHASE 6 — PRODUCTION SUPPORT (QAS)
 
-	PHASE 6 — REST API + POSTMAN (QAS)
-
-	PHASE 7 — CORE JAVA (QAS)
+	PHASE 7 — REST API + POSTMAN (QAS)
  
 	PHASE 8 — SPRING BOOT + JPA (QAS)
 
@@ -19,9 +19,7 @@
 	PHASE 10 — SPRING SECURITY + JWT (QAS)
 
 	=======================================
-	Banking / Payment Management System 2.0
-	=======================================
-
+	
 	PHASE 1 — PRODUCTION SCENARIOS (QAS)
 
 	PHASE 2 — SERVICENOW / JIRA (QAS)
